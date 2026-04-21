@@ -1,0 +1,31 @@
+1. Update App.css
+○ Add basic styles to center the content, add spacing, and style each
+card. For example:
+■ Add a border and padding to each profile card.
+■ Use flexbox or grid for alignment.
+/* App.css */
+.App {
+  text-align: center;
+  padding: 20px;
+} 
+.profiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.profile-card {
+  border: 1px solid #ccc;
+  padding: 20px;
+  width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.profile-card h2 {
+  margin-top: 0;
+}
+.profile-card p {
+  margin: 5px 0;
+}   
+
+  
